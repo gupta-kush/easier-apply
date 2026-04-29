@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build artifacts (packaged extension uploads)
+*.zip
+*.crx
+*.pem
+build/
+dist/
+
+# Node tooling (if added later)
+node_modules/
+npm-debug.log*
+yarn-error.log
