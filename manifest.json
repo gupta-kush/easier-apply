@@ -3,6 +3,7 @@
   "name": "Easier Apply for LinkedIn",
   "version": "1.0.0",
   "description": "Makes LinkedIn's Easy Apply actually easy — auto-unchecks the follow-company prompt before you submit.",
+  "homepage_url": "https://github.com/gupta-kush/easier-apply",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",

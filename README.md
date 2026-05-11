@@ -30,6 +30,8 @@ This avoids the common pitfall where `checkbox.checked = false` is silently over
 
 The extension does not collect, transmit, or store any data. It runs entirely client-side on `linkedin.com` and only modifies a single checkbox state. No analytics, no network requests, no permissions beyond the content script match pattern.
 
+Full policy: [PRIVACY.md](PRIVACY.md).
+
 ## Project layout
 
 ```
@@ -38,9 +40,11 @@ easier-apply/
 ├── content.js              # the entire extension (single content script)
 ├── icons/                  # 16/48/128 px PNGs
 ├── tools/
-│   └── generate-icons.py   # rebuilds placeholder icons (Pillow)
+│   ├── generate-icons.py   # rebuilds placeholder icons (Pillow)
+│   └── build.py            # packages the Web Store upload zip
 ├── CHANGELOG.md
 ├── LICENSE
+├── PRIVACY.md
 └── README.md
 ```
 
@@ -56,6 +60,14 @@ python tools/generate-icons.py
 ```
 
 Replace these icons with branded artwork before submitting to the Chrome Web Store.
+
+To package the extension for upload to the Web Store:
+
+```bash
+python tools/build.py
+```
+
+The zip lands at `build/easier-apply-v<version>.zip` and contains only the runtime files (manifest, content script, icons).
 
 ## Limitations
 
